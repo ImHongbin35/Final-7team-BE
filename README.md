@@ -1,5 +1,8 @@
 # Final-7team-BE
 
+> 팀 프로젝트([Kernel180-BE12/Final-7team-BE](https://github.com/Kernel180-BE12/Final-7team-BE))의 Fork입니다.
+> 본인(임홍빈)이 담당한 상품 데이터 수집(product-data-collector) 파트는 [`feature/product-data-collector` 브랜치의 커밋 목록](https://github.com/ImHongbin35/Final-7team-BE/commits/feature/product-data-collector?author=ImHongbin35)에서 확인할 수 있습니다.
+
 # 로깅·예외처리·Validation·TraceId·AOP 기능 가이드
 
 ## 로깅 기능 (@Loggable)
